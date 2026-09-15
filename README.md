@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Islam Lutfi 👋
 
-<!--
-**islam-lutfi/islam-lutfi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛠️ IT Specialist | Front-End & Flutter Developer
+Passionate about building seamless mobile applications, responsive web interfaces, and maintaining IT infrastructure.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧰 Tech Stack & Skills
+- **Mobile Development:** Flutter, Dart
+- **Web Development:** HTML5, CSS3, JavaScript
+- **IT & Hardware:** Hardware Maintenance, System Diagnostics, Network Fundamentals
+
+---
+
+### 📫 Connect with Me
+- 💼 **LinkedIn:** [linkedin.com/in/islam-lutfi](https://www.linkedin.com/in/islam-lutfi)
+- 📧 **Email:** islam.lutfi@outlook.com
