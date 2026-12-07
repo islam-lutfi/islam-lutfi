@@ -1,15 +1,15 @@
 # Hi there, I'm Islam Lutfi 👋
 
 ### 🛠️ Software Developer | Embedded Systems & Hardware Maintenance Specialist
-IT student and hands-on developer building cross-platform mobile applications (**Flutter**), desktop/web systems (**C#**, **C++**, **HTML/CSS**), and **ESP32** hardware prototypes, backed by practical expertise in smartphone and computer diagnostics.
+IT student and hands-on developer building cross-platform mobile applications (**Flutter**), desktop/web systems (**C#**, **HTML/CSS**), and hardware prototypes, backed by practical expertise in smartphone and computer diagnostics.
 
 ---
 
 ### 🧰 Tech Stack & Skills
-- **Mobile & Desktop Development:** Flutter, Dart, C#, C++
-- **Web Development:** HTML5, CSS3, JavaScript, Three.js
+- **Mobile & Desktop Development:** Flutter, Dart, C#
+- **Web Development:** HTML5, CSS3, JavaScript
 - **Databases & Backend:** MySQL, Firebase, Supabase, REST APIs
-- **Embedded Systems & IoT:** ESP32, ESP32-S3, Arduino, PlatformIO, BLE
+- **Embedded Systems & IoT:** ESP, Arduino, PlatformIO, BLE
 - **Hardware & IT Maintenance:** Smartphone Hardware & Software Servicing, Laptop/PC Maintenance, System Diagnostics
 - **Tools:** Git, GitHub, VS Code, Android Studio
 
@@ -32,12 +32,12 @@ IT student and hands-on developer building cross-platform mobile applications (*
 
 ## نبذة بالعربية
 
-مطور برمجيات وأنظمة مدمجة (ESP32) ومختص صيانة أجهزة، مقيم في حلب، سوريا، وطالب تقانة معلومات. أعمل على بناء تطبيقات وتجارب عملية تجمع بين البرمجة، قواعد البيانات، والعتاد الصلب.
+مطور برمجيات وأنظمة مدمجة ومختص صيانة أجهزة، مقيم في حلب، سوريا، وطالب تقانة معلومات. أعمل على بناء تطبيقات وتجارب عملية تجمع بين البرمجة، قواعد البيانات، والعتاد.
 
 ### أبرز المهارات
-- **البرمجة وتطوير التطبيقات:** Flutter، Dart، C#، C++، HTML5، CSS3، JavaScript، Three.js
+- **البرمجة وتطوير التطبيقات:** Flutter، Dart، C#، HTML5، CSS3  Three.js
 - **قواعد البيانات والخدمات السحابية:** MySQL، Firebase، Supabase، واجهات برمجة التطبيقات (APIs)
-- **الأنظمة المدمجة والصيانة:** ESP32، ESP32-S3، Arduino، PlatformIO، BLE، فحص وصيانة الهواتف والحواسيب
+- **الأنظمة المدمجة والصيانة:** ESP، Arduino، PlatformIO، BLE، فحص وصيانة الهواتف والحواسيب
 
 ### أبرز المشاريع
 - **SharePull:** تطبيق لمشاركة الملفات محلياً بين الأجهزة بدون إنترنت عبر Nearby Connections.
