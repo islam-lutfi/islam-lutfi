@@ -1,26 +1,26 @@
 # Hi there, I'm Islam Lutfi 👋
 
 ### 🛠️ Software Developer | Embedded Systems & Hardware Maintenance Specialist
-IT student and hands-on developer building cross-platform mobile applications (**Flutter**), desktop/web systems (**C#**, **HTML/CSS**), and hardware prototypes, backed by practical expertise in smartphone and computer diagnostics.
+IT student and hands-on developer building cross-platform mobile applications (**Flutter**), desktop and web systems (**C#**, **HTML5**, **CSS3**, **JavaScript**), and hardware prototypes (**C++**, **ESP**), backed by practical expertise in smartphone and computer diagnostics and repair.
 
 ---
 
 ### 🧰 Tech Stack & Skills
 - **Mobile & Desktop Development:** Flutter, Dart, C#
-- **Web Development:** HTML5, CSS3, JavaScript
+- **Web Development:** HTML5, CSS3, JavaScript,
 - **Databases & Backend:** MySQL, Firebase, Supabase, REST APIs
-- **Embedded Systems & IoT:** ESP, Arduino, PlatformIO, BLE
-- **Hardware & IT Maintenance:** Smartphone Hardware & Software Servicing, Laptop/PC Maintenance, System Diagnostics
+- **Embedded Systems & IoT:** C++, ESP, Arduino, PlatformIO, BLE, Wi-Fi CSI Sensing
+- **Hardware & IT Maintenance:** Smartphone Hardware & Software Servicing, Laptop/PC & Electronics Maintenance, System Diagnostics
 - **Tools:** Git, GitHub, VS Code, Android Studio
 
 ---
 
 ### 🚀 Featured Projects
-- **SharePull** *(Flutter, Dart, Google Nearby Connections)* — Offline peer-to-peer Android file transfer application for high-speed local sharing without internet.
-- **Sultan Agent** *(Flutter, Dart, AI APIs)* — Multimodal AI assistant mobile client supporting text and media workflows.
-- **ESP32 Hardware Password Manager & TOTP Vault** *(C++, PlatformIO, ESP32, BLE)* — Standalone encrypted credential vault and two-factor authenticator with touch screen and BLE time sync.
-- **Wi-Fi RF Sensing & Motion Detection Prototype** *(C++, ESP32-S3, Three.js)* — Embedded firmware and 3D visualization pipeline for wireless signal-based motion detection.
-- **Educational Center Management System** *(C#, MySQL)* — Relational database and desktop management software for student records, schedules, and payments.
+- **SharePull** *(Flutter, Dart, Google Nearby Connections)* — Offline Android file transfer app that sends files directly between nearby devices without internet.
+- **Sultan Agent** *(Flutter, Dart, Gemini API)* — Multimodal AI assistant app supporting text, voice, image input, and local storage.
+- **ESP32 Hardware Password Manager & TOTP Vault** *(C++, PlatformIO, ESP32, BLE)* — Standalone physical device that stores passwords and generates time-based two-factor codes (TOTP) with a touch screen and BLE time sync.
+- **Wi-Fi RF Sensing & Motion Detection Prototype** *(C++, ESP32-S3, Three.js)* — Prototype that detects movement using wireless signal changes (CSI) and displays it in a 3D view.
+- **Educational Center Management System** *(C#, MySQL)* — Management system for organizing students, courses, schedules, and payments.
 
 ---
 
@@ -32,18 +32,23 @@ IT student and hands-on developer building cross-platform mobile applications (*
 
 ## نبذة بالعربية
 
-مطور برمجيات وأنظمة مدمجة ومختص صيانة أجهزة، مقيم في حلب، سوريا، وطالب تقانة معلومات. أعمل على بناء تطبيقات وتجارب عملية تجمع بين البرمجة، قواعد البيانات، والعتاد.
+مطور برمجيات وأنظمة مدمجة وفني صيانة أجهزة (هواتف، حواسيب، وإلكترونيات)، مقيم في حلب، سوريا، وطالب دبلوم تقانة معلومات. أعمل على بناء تطبيقات الويب والموبايل والأنظمة المكتبية والنماذج المدمجة القائمة على العتاد الفعلي، إلى جانب تشخيص الأعطال وإصلاح الأجهزة عملياً.
 
 ### أبرز المهارات
-- **البرمجة وتطوير التطبيقات:** Flutter، Dart، C#، HTML5، CSS3  Three.js
-- **قواعد البيانات والخدمات السحابية:** MySQL، Firebase، Supabase، واجهات برمجة التطبيقات (APIs)
-- **الأنظمة المدمجة والصيانة:** ESP، Arduino، PlatformIO، BLE، فحص وصيانة الهواتف والحواسيب
+- **البرمجة وتطوير التطبيقات:** Flutter، Dart، C#، C++، HTML5، CSS3، JavaScript،
+- **قواعد البيانات والخدمات الخلفية:** MySQL، Firebase، Supabase، REST APIs
+- **الأنظمة المدمجة والعتاد:** ESP، Arduino، PlatformIO، BLE، استشعار الحركة عبر إشارات Wi-Fi (CSI)، وفحص وصيانة الهواتف والحواسيب والإلكترونيات
+- **أدوات التطوير:** Git، GitHub، VS Code، Android Studio
 
 ### أبرز المشاريع
-- **SharePull:** تطبيق لمشاركة الملفات محلياً بين الأجهزة بدون إنترنت عبر Nearby Connections.
-- **Sultan Agent:** مساعد تفاعلي متعدد الوسائط مبني بـ Flutter.
-- **ESP32 Password & TOTP Vault:** خزنة كلمات مرور ومصادقة ثنائية (TOTP) على متحكم ESP32 مع شاشة لمس ومزامنة عبر BLE.
-- **Wi-Fi Motion Sensing Prototype:** نموذج استشعار حركة لاسلكي باستخدام شريحتي ESP32-S3 وتصور تفاعلي بـ C++ وThree.js.
-- **نظام إدارة المراكز التعليمية:** نظام لإدارة الطلاب، الدورات، الجداول، والمدفوعات.
+- **SharePull:** تطبيق لنقل الملفات مباشرة بين أجهزة أندرويد بدون إنترنت عبر Nearby Connections.
+- **Sultan Agent:** مساعد ذكاء اصطناعي متعدد الوسائط يدعم النصوص والصوت والصور والتخزين المحلي.
+- **ESP32 Password & TOTP Vault:** جهاز مستقل لحفظ كلمات المرور وتوليد رموز التحقق الثنائي المؤقتة (TOTP) مع شاشة لمس ومزامنة الوقت عبر BLE.
+- **Wi-Fi Motion Sensing Prototype:** نموذج لاستشعار الحركة عبر تغيّر إشارات Wi-Fi (CSI) باستخدام شريحتي ESP32-S3 مع عرض ثلاثي الأبعاد عبر C++ وThree.js.
+- **نظام إدارة المراكز التعليمية:** نظام لإدارة بيانات الطلاب، الدورات، الجداول، والمدفوعات.
 
 **للتواصل:** `islam.lutfi@outlook.com` | **الموقع:** `https://islam-lutfi.github.io/`
+
+---
+
+`ȊＳᴸǟₘ ℓᵤⱡẜℑ`
